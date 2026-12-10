@@ -1,0 +1,14 @@
+C:\Users\A7md\source\repos\Task 4 oop\Task 4 oop\bin\Debug\net8.0\Task 4 oop.exe
+C:\Users\A7md\source\repos\Task 4 oop\Task 4 oop\bin\Debug\net8.0\Task 4 oop.deps.json
+C:\Users\A7md\source\repos\Task 4 oop\Task 4 oop\bin\Debug\net8.0\Task 4 oop.runtimeconfig.json
+C:\Users\A7md\source\repos\Task 4 oop\Task 4 oop\bin\Debug\net8.0\Task 4 oop.dll
+C:\Users\A7md\source\repos\Task 4 oop\Task 4 oop\bin\Debug\net8.0\Task 4 oop.pdb
+C:\Users\A7md\source\repos\Task 4 oop\Task 4 oop\obj\Debug\net8.0\Task 4 oop.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\A7md\source\repos\Task 4 oop\Task 4 oop\obj\Debug\net8.0\Task 4 oop.AssemblyInfoInputs.cache
+C:\Users\A7md\source\repos\Task 4 oop\Task 4 oop\obj\Debug\net8.0\Task 4 oop.AssemblyInfo.cs
+C:\Users\A7md\source\repos\Task 4 oop\Task 4 oop\obj\Debug\net8.0\Task 4 oop.csproj.CoreCompileInputs.cache
+C:\Users\A7md\source\repos\Task 4 oop\Task 4 oop\obj\Debug\net8.0\Task 4 oop.dll
+C:\Users\A7md\source\repos\Task 4 oop\Task 4 oop\obj\Debug\net8.0\refint\Task 4 oop.dll
+C:\Users\A7md\source\repos\Task 4 oop\Task 4 oop\obj\Debug\net8.0\Task 4 oop.pdb
+C:\Users\A7md\source\repos\Task 4 oop\Task 4 oop\obj\Debug\net8.0\Task 4 oop.genruntimeconfig.cache
+C:\Users\A7md\source\repos\Task 4 oop\Task 4 oop\obj\Debug\net8.0\ref\Task 4 oop.dll
